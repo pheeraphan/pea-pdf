@@ -1,0 +1,43 @@
+{
+  "name": "PEAC3Craft PDF Studio | มนุษย์สายฟ้า ชุดเครื่องมือจัดการเอกสารอัจฉริยะ",
+  "short_name": "PEAC3Craft PDF",
+  "description": "ระบบจัดการและแก้ไขไฟล์ PDF ภาษาไทยประสิทธิภาพสูง พลังมนุษย์สายฟ้า ทำงานแบบออฟไลน์ 100% ปลอดภัย ไม่ส่งข้อมูลออกนอกเครื่อง",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f172a",
+  "theme_color": "#7400b8",
+  "categories": ["utilities", "productivity", "business"],
+  "icons": [
+    {
+      "src": "/img/peacraft-hero.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "รวมไฟล์ PDF",
+      "short_name": "รวมไฟล์",
+      "description": "รวมไฟล์ PDF และรูปภาพ",
+      "url": "/#tool=merge",
+      "icons": [{ "src": "/img/peacraft-hero.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "แก้ไข PDF (Studio)",
+      "short_name": "แก้ไข PDF",
+      "description": "สตูดิโอแก้ไขและเพิ่มข้อความ PDF",
+      "url": "/#tool=edit",
+      "icons": [{ "src": "/img/peacraft-hero.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "ประทับลายเซ็น",
+      "short_name": "ลงชื่อ",
+      "description": "เซ็นเอกสาร PDF",
+      "url": "/#tool=esign",
+      "icons": [{ "src": "/img/peacraft-hero.png", "sizes": "192x192" }]
+    }
+  ]
+}

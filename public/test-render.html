@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="/js/vendor/pdf-lib.min.js"></script>
+  <script src="/js/vendor/pdf.min.js"></script>
+  <script src="/js/pdf-engine.js"></script>
+</head>
+<body>
+  <div id="output">Running...</div>
+  <script>
+    async function runTest() {
+      try {
+        console.log('PDFLib loaded:', typeof PDFLib);
+        console.log('pdfjsLib loaded:', typeof pdfjsLib);
+        console.log('workerSrc:', pdfjsLib.GlobalWorkerOptions.workerSrc);
+
+        const doc = await PDFLib.PDFDocument.create();
+        const page = doc.addPage([300, 400]);
+        page.drawText('Test Real Content');
+        const bytes = await doc.save();
+        const file = new File([bytes], 'test.pdf', { type: 'application/pdf' });
+
+        console.log('Starting renderPageThumbnail...');
+        const res = await PDFEngine.renderPageThumbnail(file);
+        console.log('Thumbnail result isFallback:', res.dataUrl.length < 5000);
+        document.getElementById('output').textContent = 'DONE: ' + (res.dataUrl ? res.dataUrl.slice(0, 50) : 'null');
+      } catch (e) {
+        console.error('TEST ERROR:', e.message, e.stack);
+        document.getElementById('output').textContent = 'ERROR: ' + e.message;
+      }
+    }
+    runTest();
+  </script>
+</body>
+</html>

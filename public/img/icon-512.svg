@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="peaGrad512" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3c096c"/>
+      <stop offset="50%" stop-color="#5a189a"/>
+      <stop offset="100%" stop-color="#7b2fbf"/>
+    </linearGradient>
+    <linearGradient id="goldGrad512" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffb703"/>
+      <stop offset="50%" stop-color="#fb8500"/>
+      <stop offset="100%" stop-color="#ffb703"/>
+    </linearGradient>
+    <filter id="shadow512" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <!-- Background Rounded Rect -->
+  <rect width="512" height="512" rx="112" fill="url(#peaGrad512)"/>
+  <!-- Gold Border Accent -->
+  <rect x="10" y="10" width="492" height="492" rx="102" fill="none" stroke="url(#goldGrad512)" stroke-width="8" opacity="0.85"/>
+  <!-- Document Shape -->
+  <path d="M 160 110 L 300 110 L 364 174 L 364 390 C 364 404 352 416 338 416 L 160 416 C 146 416 134 404 134 390 L 134 136 C 134 122 146 110 160 110 Z" fill="#ffffff" filter="url(#shadow512)"/>
+  <!-- Folded Corner -->
+  <path d="M 300 110 L 300 174 L 364 174 Z" fill="#cbd5e1"/>
+  <!-- Lightning Bolt (Gold) -->
+  <path d="M 264 165 L 194 278 L 248 278 L 226 372 L 320 252 L 260 252 Z" fill="url(#goldGrad512)"/>
+  <!-- Text Label -->
+  <text x="256" y="468" text-anchor="middle" font-family="'Prompt', sans-serif" font-weight="900" font-size="36" fill="#ffb703" letter-spacing="2">PEAC3Craft</text>
+</svg>

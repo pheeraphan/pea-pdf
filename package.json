@@ -1,0 +1,21 @@
+{
+  "name": "peac3craft-pdf-studio",
+  "version": "1.0.0",
+  "description": "PEAC3Craft PDF Studio - Lightning Hero Smart Thai PDF Suite (Client-side & Express API)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "docx-preview": "^0.4.1",
+    "express": "^4.21.2",
+    "jszip": "^3.10.2",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^3.11.174",
+    "qrcode": "^1.5.4",
+    "xlsx": "^0.18.5"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

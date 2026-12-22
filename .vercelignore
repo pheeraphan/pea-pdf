@@ -1,0 +1,10 @@
+ROVA_Launcher
+ROVA_Launcher/
+scratch/
+scratch
+.agents/
+*.zip
+*.bat
+*.ps1
+*.md
+slides_extracted.txt
